@@ -24,7 +24,7 @@ claude install-skill https://github.com/Maryeus/rtl-skill
 
 ### Claude.ai (web/app)
 
-Download the `.skill` file from [Releases](https://github.com/Maryeus/rtl-skill/releases) and drag it into your Claude conversation.
+Download the `.skill` file from (https://github.com/Maryeus/rtl-skill/raw/main/arabic-rtl.skill) and drag it into your Claude conversation.
 
 ## When does it trigger?
 
